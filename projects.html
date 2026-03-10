@@ -23,6 +23,14 @@
     <h1>My Projects</h1>
 </header>
 
+<div id="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="html">HTML/CSS</button>
+        <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+        <button class="filter-btn" data-filter="javascript">JavaScript</button>
+    </div>
+
+
 <main>
     <!-- Project 1 -->
     <article>
@@ -36,7 +44,22 @@
             <li>GitHub Pages</li>
         </ul>
         <a href="#">Live Demo</a> | <a href="https://github.com/Thobo-svg/My-github-page.git">GitHub Repository</a>
+
+    <article class="project-card" data-category="html">  <!-- ADD class and data-category -->
+        <h2>Project 1: Personal Portfolio</h2>
+        <p>This is the portfolio you built in Tutorial 5!</p>
+        ...
     </article>
+
+    <article class="project-card" data-category="bootstrap">  <!-- ADD class and data-category -->
+        <h2>Project 2: Your Next Project</h2>
+        ...
+    
+
+
+    </article>
+
+
     
     <!-- Project 2 -->
     <article>
